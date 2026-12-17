@@ -1,2 +1,2 @@
-title: draft
+title: from main
 status: draft
