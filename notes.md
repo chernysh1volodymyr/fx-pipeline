@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 title: from main
+=======
+title: from a
+>>>>>>> exp/a
 status: draft
